@@ -41,3 +41,5 @@ Run with `sudo ./onboard.sh users.csv`. The script creates missing groups and us
 | Terminal showed `>` and commands didn't run | Unclosed quote in a `printf` command | Pressed Ctrl+C and re-entered it on one line |
 | Account still showed "Account expires: never" | Offboarding command had not applied | Re-ran `usermod` with a full date and verified with `chage -l` |
 | Script syntax error on line 5 | Typed `:` instead of `;` before `then` | Edited the line and checked with `bash -n` |
+<img width="570" height="281" alt="Screenshot 2026-12-29 at 8 18 49 PM" src="https://github.com/user-attachments/assets/bc5e1c42-5615-40da-95b6-3076403c3fee" />
+
